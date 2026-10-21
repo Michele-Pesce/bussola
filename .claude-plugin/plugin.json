@@ -1,0 +1,9 @@
+{
+  "name": "bussola",
+  "version": "1.0.0",
+  "description": "All'inizio di un lavoro fa al massimo tre domande e ti dice quali skill installate usare e in che ordine. Qualità del risultato prima del costo. Si invoca con /bussola.",
+  "author": { "name": "Michele Pesce" },
+  "homepage": "https://github.com/Michele-Pesce/bussola",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "router", "planning", "italiano"]
+}

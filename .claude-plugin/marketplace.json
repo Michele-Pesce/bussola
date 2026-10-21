@@ -1,0 +1,14 @@
+{
+  "name": "bussola",
+  "owner": { "name": "Michele Pesce" },
+  "metadata": {
+    "description": "Bussola: la skill per Claude Code che sceglie le skill giuste per ogni lavoro."
+  },
+  "plugins": [
+    {
+      "name": "bussola",
+      "description": "All'inizio di un lavoro fa al massimo tre domande e ti dice quali skill installate usare e in che ordine. Qualità del risultato prima del costo.",
+      "source": "./"
+    }
+  ]
+}
